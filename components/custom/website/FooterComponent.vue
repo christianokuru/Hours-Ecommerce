@@ -58,7 +58,11 @@ import FooterLinksComponent from './FooterLinksComponent.vue';
         </div>
   
         <div class="mt-10 text-center text-gray-500 text-sm border-t border-gray-800 pt-4">
-          © {{ new Date().getFullYear() }} ShopNow. All rights reserved.
+          <p>© {{ new Date().getFullYear() }} ShopNow. All rights reserved.</p>
+          <p class="mt-1">
+            Made with love by
+            <a href="https://kylva.com" target="_blank" rel="noopener" class="underline underline-offset-4 hover:text-white">Kylva</a>
+          </p>
         </div>
       </div>
     </footer>
